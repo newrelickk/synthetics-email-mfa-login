@@ -10,7 +10,7 @@
 # 展開手順
 1. Google Apps Script(GAS)の展開
    1. Google Driveで、Google Apps Scriptのファイルを新規作成する。![](./images/new-gas.png)
-   2. [./src/code.gs](./src/code.gs])のコードをコピーして保存する。
+   2. [./src/code.gs](./src/code.gs)のコードをコピーして保存する。
    3. デプロイ > 新しいデプロイを選択。
    4. ギアアイコンから「ウェブアプリ」を選択。 ![デプロイ設定](./images/deploy-settings.png)
    5. アクセスできるユーザを「全員」にしてデプロイする。
